@@ -3,234 +3,458 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Skyline Drop – Datenschutz / Privacy</title>
+<title>Study Farm – Rechtliches / Legal</title>
 <style>
-  :root { --bg: #f6f4fb; --text: #221f33; --muted: #6a6582; --accent: #5b4fd6; --card: #ffffff; --line: #e2def0; --gold: #b7791f; }
+  :root { --bg: #fbf8f1; --text: #2b2620; --muted: #6b6257; --accent: #4f8a3c; --card: #ffffff; --line: #e6dfd2; }
   @media (prefers-color-scheme: dark) {
-    :root { --bg: #16182e; --text: #ebe8f7; --muted: #a39fbd; --accent: #a99cff; --card: #1f2240; --line: #34385e; --gold: #ffc94d; }
+    :root { --bg: #1d1b17; --text: #ece6da; --muted: #a89f92; --accent: #8cc276; --card: #26231e; --line: #3a362f; }
   }
   * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
   body { margin: 0; background: var(--bg); color: var(--text);
          font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
   main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
   h1 { font-size: 1.8rem; margin: 0 0 4px; }
-  h2 { font-size: 1.15rem; margin: 28px 0 6px; }
+  h2 { font-size: 1.4rem; margin: 8px 0 4px; }
+  h3 { font-size: 1.08rem; margin: 24px 0 4px; }
   .muted { color: var(--muted); }
-  nav { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+  nav { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 12px 0 0; }
   nav a { color: var(--accent); font-weight: 600; }
-  section.lang { background: var(--card); border: 1px solid var(--line);
-                 border-radius: 16px; padding: 8px 24px 20px; margin-top: 24px;
-                 scroll-margin-top: 16px; }
+  nav .label { color: var(--muted); font-weight: 600; min-width: 64px; }
+  section.doc { background: var(--card); border: 1px solid var(--line);
+                border-radius: 16px; padding: 16px 24px 20px; margin-top: 24px;
+                scroll-margin-top: 16px; }
   ul { padding-left: 20px; }
   li { margin: 4px 0; }
   a { color: var(--accent); overflow-wrap: anywhere; }
-  .short { border-left: 4px solid var(--gold); padding: 4px 0 4px 14px; }
+  .top { display: inline-block; margin-top: 16px; font-size: .9rem; }
 </style>
 </head>
 <body>
-<main>
-  <h1>Skyline Drop</h1>
-  <p class="muted">Datenschutzerklärung und Impressum · Privacy Policy and Imprint</p>
-  <nav><a href="#de">Datenschutz</a><a href="#impressum">Impressum</a><a href="#en">Privacy (English)</a><a href="#imprint">Imprint</a></nav>
+<main id="top">
+  <h1>Study Farm</h1>
+  <p class="muted">Datenschutz, Nutzungsbedingungen und Impressum · Privacy, terms and imprint</p>
+  <nav><span class="label">Deutsch</span>
+    <a href="#datenschutz">Datenschutz</a>
+    <a href="#nutzungsbedingungen">Nutzungsbedingungen</a>
+    <a href="#impressum">Impressum</a></nav>
+  <nav><span class="label">English</span>
+    <a href="#privacy">Privacy Policy</a>
+    <a href="#terms">Terms of Use</a>
+    <a href="#imprint">Imprint</a></nav>
 
   <!-- ===================================================== DEUTSCH -->
-  <section class="lang" id="de" lang="de">
-    <h2>Datenschutzerklärung</h2>
-    <p class="muted">Stand: 22. November 2026</p>
 
-    <h2>Verantwortlicher</h2>
+  <section class="doc" id="datenschutz" lang="de">
+    <h2>Datenschutzerklärung</h2>
+    <p class="muted">Stand: 25. November 2026</p>
+
+    <h3>Verantwortlicher</h3>
     <p>Joost Mispagel<br>
     Lachnerstraße 11<br>
-    76131 Karlsruhe, Deutschland<br>
+    76131, Karlsruhe, Deutschland<br>
     E-Mail: <a href="mailto:joost.mispagel@gmail.com">joost.mispagel@gmail.com</a></p>
 
-    <h2>Kurz gesagt</h2>
-    <p class="short">Skyline Drop braucht kein Konto, und ich selbst erhebe keine
-    personenbezogenen Daten. Dein Spielstand bleibt auf deinem Gerät. Die App
-    finanziert sich durch Werbung von <strong>Google AdMob</strong>; dafür
-    verarbeitet Google Daten wie die Werbe-ID deines Geräts. Personalisierte
-    Werbung erhältst du in der EU nur, wenn du zustimmst.</p>
+    <h3>Kurz gesagt</h3>
+    <p>Study Farm braucht kein Konto und enthält weder Werbung noch Analyse-
+    oder Tracking-Dienste. Dein Spielstand bleibt auf deinem Gerät. Nur für
+    Käufe in der App (das Abo Study Farm Pro und einzelne Skins) und deren
+    Prüfung werden die dafür nötigen Daten an Google Play und an den Dienst
+    RevenueCat übertragen, der die Käufe für mich verwaltet.</p>
 
-    <h2>Daten auf deinem Gerät</h2>
-    <p>Folgende Daten werden ausschließlich lokal auf deinem Gerät gespeichert
-    und nicht an mich übertragen: deine Bestpunktzahl, deine Münzen, gekaufte
-    und ausgewählte Skins sowie die Einstellung „Ton an/aus“. Wenn du die App
-    deinstallierst oder ihre Daten in den Android-Einstellungen löschst, werden
-    sie vollständig entfernt.</p>
+    <h3>Daten auf deinem Gerät</h3>
+    <p>Dein Spielstand (z. B. deine Farm, Münzen, Erfahrungspunkte, der Name
+    deiner Farm, deine Fokuszeiten, Statistiken, Ziele und Einstellungen sowie
+    welche Skins deine Gebäude tragen) wird lokal auf deinem Gerät gespeichert und nicht an mich übertragen. Wenn du
+    die App deinstallierst oder ihre Daten in den Android-Einstellungen
+    löschst, werden diese Daten entfernt. Damit deine Käufe auch offline
+    funktionieren, merkt sich die App auf deinem Gerät außerdem, ob du Pro hast
+    und welche Skins du gekauft hast.</p>
+    <p>Hast du die Android-Datensicherung aktiviert, kann Android diese Daten
+    in deinem Google-Konto sichern, damit sie auf einem neuen Gerät
+    wiederhergestellt werden können. Das steuerst du in den Einstellungen
+    deines Geräts; die Sicherung erfolgt durch Google, nicht durch mich.</p>
 
-    <h2>Werbung (Google AdMob)</h2>
-    <p>Die App zeigt Werbung über Google AdMob, einen Dienst der Google Ireland
-    Limited, Gordon House, Barrow Street, Dublin 4, Irland. Es gibt
-    Vollbild-Werbung zwischen einzelnen Spielrunden und freiwillige
-    Belohnungsvideos (z. B. „Weiterspielen“). Damit Werbung ausgeliefert,
-    gezählt und gegen Betrug geschützt werden kann, verarbeitet Google unter
-    anderem:</p>
+    <h3>Käufe in der App: Google Play</h3>
+    <p>In der App kannst du das Abo Study Farm Pro sowie Skins (neue Looks für
+    deine Gebäude, einzeln oder als Paket) kaufen. Beides wird über Google
+    Play verkauft. Kauf, Zahlung, Erstattung und beim Abo auch Verlängerung
+    und Kündigung wickelt Google ab (Google Ireland
+    Ltd. bzw. Google Commerce Ltd., Gordon House, Barrow Street, Dublin 4,
+    Irland). Deine Zahlungsdaten erhalte ich nicht. Es gilt die
+    <a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a>.</p>
+
+    <h3>Käufe in der App: RevenueCat</h3>
+    <p>Um zu prüfen, ob du Study Farm Pro hast und welche Skins du gekauft
+    hast, und um Käufe auf einem neuen Gerät wiederherzustellen, nutzt die App
+    den Dienst RevenueCat (RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511,
+    USA). Dabei werden verarbeitet:</p>
     <ul>
-      <li>die Werbe-ID deines Geräts (Android Advertising ID) bzw. andere Gerätekennungen,</li>
-      <li>deine IP-Adresse (daraus wird ein ungefährer Standort abgeleitet),</li>
-      <li>Geräte- und App-Informationen (z. B. Gerätemodell, Betriebssystem, Sprache, App-Version),</li>
-      <li>Interaktionen mit der Werbung (z. B. Einblendungen und Klicks).</li>
+      <li>eine zufällig erzeugte, anonyme Nutzer-ID (kein Name, keine E-Mail-Adresse),</li>
+      <li>dein Kauf- und Abo-Verlauf (z. B. gekauftes Abo oder gekaufte Skins,
+      Preis und Währung, Kaufdatum, beim Abo Ablaufdatum und Testzeitraum,
+      Erstattungen, Kaufbeleg von Google Play),</li>
+      <li>technische Angaben wie App-Version, Android-Version, Spracheinstellung,
+      Land sowie die IP-Adresse beim Verbindungsaufbau.</li>
     </ul>
-    <p><strong>Rechtsgrundlage:</strong> Personalisierte Werbung und das Speichern
-    bzw. Auslesen von Kennungen auf deinem Gerät erfolgen nur mit deiner
-    Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Diese
-    Einwilligung wird beim ersten Start über ein Einwilligungsfenster von
-    Google abgefragt. Ohne Einwilligung können nicht personalisierte oder
-    eingeschränkte Anzeigen ausgeliefert werden.</p>
-    <p><strong>Widerruf:</strong> Du kannst deine Einwilligung jederzeit über
-    die Datenschutzeinstellungen in der App ändern oder widerrufen. Außerdem
-    kannst du in den Android-Einstellungen unter „Datenschutz → Werbung“ deine
-    Werbe-ID zurücksetzen oder löschen.</p>
-    <p>Google kann Daten auch in Ländern außerhalb der EU verarbeiten, etwa in
-    den USA. Google ist nach dem EU-US Data Privacy Framework zertifiziert und
-    verwendet zusätzlich Standardvertragsklauseln. Mehr Informationen:
-    <a href="https://policies.google.com/technologies/partner-sites">Wie Google Daten aus Apps von Partnern verwendet</a>
-    und die <a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a>.</p>
+    <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Erfüllung des
+    Vertrags über das Abo bzw. den Skin) sowie Art. 6 Abs. 1 lit. f DSGVO
+    (berechtigtes Interesse an einer zuverlässigen Verwaltung der Käufe). RevenueCat verarbeitet die Daten in
+    meinem Auftrag auf Grundlage eines Auftragsverarbeitungsvertrags. Da
+    RevenueCat seinen Sitz in den USA hat, können Daten in die USA übertragen
+    werden; dies erfolgt auf Grundlage der EU-Standardvertragsklauseln
+    (Art. 46 DSGVO). Mehr dazu in der
+    <a href="https://www.revenuecat.com/privacy">Datenschutzerklärung von RevenueCat</a>.</p>
+    <p>Auch wenn du nie etwas kaufst, nimmt die App beim Start kurz Kontakt zu
+    RevenueCat auf, um den Stand deiner Käufe und die angebotenen Skins mit
+    ihren Preisen abzufragen; dabei werden nur die anonyme Nutzer-ID und die
+    technischen Angaben übertragen.</p>
 
-    <h2>Berechtigungen</h2>
-    <ul>
-      <li><strong>Internet</strong> – zum Laden der Werbung.</li>
-      <li><strong>Vibration</strong> – für kurzes Vibrationsfeedback beim Spielen.</li>
-      <li><strong>Werbe-ID</strong> – wird vom Werbe-SDK von Google verwendet (siehe oben).</li>
-    </ul>
-    <p>Die App fordert keinen Zugriff auf Kamera, Mikrofon, genauen Standort,
-    Kontakte oder deine Dateien an.</p>
+    <h3>Speicherdauer</h3>
+    <p>Kaufdaten werden so lange gespeichert, wie sie für die Verwaltung deines
+    Abos und die Bereitstellung deiner Skins sowie wegen gesetzlicher Aufbewahrungspflichten (z. B. steuerlich, bis
+    zu 10 Jahre) nötig sind. Danach werden sie gelöscht. Du kannst die
+    Löschung jederzeit per E-Mail verlangen, soweit keine Aufbewahrungspflicht
+    entgegensteht.</p>
 
-    <h2>Google Play</h2>
-    <p>Beim Herunterladen der App über Google Play verarbeitet Google
-    eigenständig Daten gemäß der
-    <a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a>;
-    darauf habe ich keinen Einfluss.</p>
+    <h3>Berechtigungen</h3>
+    <p>Die App nutzt den Internetzugriff (für Käufe), die
+    Google-Play-Abrechnung und, wenn du es erlaubst, Mitteilungen, die dir
+    sagen, dass eine Fokus-Sitzung vorbei ist. Diese Mitteilungen erzeugt dein
+    Gerät selbst; dafür werden keine Daten übertragen. Die App fordert keinen Zugriff auf Kamera, Mikrofon,
+    Standort, Kontakte oder Dateien an.</p>
 
-    <h2>Kinder</h2>
-    <p>Die App richtet sich nicht an Kinder unter 13 Jahren. Ich erhebe
-    wissentlich keine Daten von Kindern.</p>
+    <h3>Kinder</h3>
+    <p>Die App erhebt keine Daten, mit denen sich ein Kind identifizieren
+    ließe. Käufe über Google Play unterliegen den Einstellungen für Familien
+    und Kinder in Google Play.</p>
 
-    <h2>Deine Rechte</h2>
+    <h3>Deine Rechte</h3>
     <p>Nach der DSGVO hast du das Recht auf Auskunft, Berichtigung, Löschung,
-    Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch,
-    das Recht, eine Einwilligung jederzeit zu widerrufen, sowie das Recht,
-    dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Da ich selbst
-    keine Daten über dich speichere, betreffen Anfragen zu Werbedaten in der
-    Regel Google. Bei Fragen kannst du mich jederzeit per E-Mail erreichen.</p>
+    Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch.
+    Schreib mir dazu einfach eine E-Mail. Da ich nur eine anonyme ID kenne,
+    hilft es, wenn du mir die Bestellnummer aus deiner Google-Play-Quittung
+    nennst (sie beginnt mit „GPA.“). Außerdem hast du das Recht, dich bei
+    einer Datenschutz-Aufsichtsbehörde zu beschweren.</p>
 
-    <h2>Änderungen</h2>
-    <p>Wenn sich die App so ändert, dass weitere Daten verarbeitet werden,
-    wird diese Erklärung vorher angepasst.</p>
+    <h3>Änderungen</h3>
+    <p>Ändert sich die App so, dass andere Daten verarbeitet werden, wird diese
+    Erklärung vorher angepasst.</p>
+    <a class="top" href="#top">↑ Nach oben</a>
   </section>
 
-  <section class="lang" id="impressum" lang="de">
+  <section class="doc" id="nutzungsbedingungen" lang="de">
+    <h2>Nutzungsbedingungen</h2>
+    <p class="muted">Stand: 25. November 2026</p>
+
+    <h3>1. Geltungsbereich</h3>
+    <p>Diese Bedingungen gelten für die Nutzung der App Study Farm, des Abos
+    Study Farm Pro und der in der App angebotenen Skins. Anbieter ist Joost Mispagel (siehe
+    <a href="#impressum">Impressum</a>).</p>
+
+    <h3>2. Die App</h3>
+    <p>Study Farm ist kostenlos nutzbar. Mit dem optionalen Abo Study Farm Pro
+    werden zusätzliche Funktionen freigeschaltet, zurzeit unter anderem
+    ausführliche Statistiken, Fokus-Routinen, alle Fokus-Klänge und besondere
+    Bäume. Der genaue Umfang wird in der App vor dem Kauf angezeigt.
+    Funktionen können weiterentwickelt, ergänzt oder angepasst werden; der
+    wesentliche Umfang eines laufenden Abos wird dabei nicht verringert.
+    Außerdem kannst du Skins kaufen (siehe Abschnitt 6).</p>
+
+    <h3>3. Kauf und Preise</h3>
+    <p>Study Farm Pro und Skins werden ausschließlich über Google Play verkauft. Für Kauf
+    und Zahlung gelten zusätzlich die
+    <a href="https://play.google.com/about/play-terms/">Nutzungsbedingungen von Google Play</a>.
+    Es gelten die in der App bzw. im Google-Play-Kaufdialog angezeigten Preise
+    einschließlich der jeweils gültigen Steuern.</p>
+
+    <h3>4. Abo: Laufzeit, Verlängerung und Testzeitraum</h3>
+    <ul>
+      <li>Das Abo läuft je nach Wahl einen Monat oder ein Jahr.</li>
+      <li>Es verlängert sich automatisch um denselben Zeitraum, wenn du es nicht
+      spätestens 24 Stunden vor Ablauf kündigst. Die Zahlung erfolgt über dein
+      Google-Play-Konto.</li>
+      <li>Wird ein kostenloser Testzeitraum angeboten, geht er nach Ablauf
+      automatisch in ein kostenpflichtiges Abo über, wenn du nicht vorher
+      kündigst.</li>
+    </ul>
+
+    <h3>5. Abo: Kündigung</h3>
+    <p>Du kannst jederzeit in Google Play kündigen (Play Store → Profilbild →
+    Zahlungen und Abos → Abos) oder in der App im Profil über „Manage Subscription“. Die
+    Kündigung wird zum Ende des bereits bezahlten Zeitraums wirksam; bis dahin
+    bleibt Pro freigeschaltet. Deinstallieren der App kündigt das Abo
+    nicht.</p>
+
+    <h3>6. Skins (einmalige Käufe)</h3>
+    <ul>
+      <li>Skins sind digitale Inhalte, die das Aussehen deiner Gebäude oder
+      Tiere in der App verändern. Sie sind rein optisch und bringen keinen
+      Vorteil im Spiel. Was ein Skin oder ein Paket enthält, wird in der App
+      vor dem Kauf angezeigt.</li>
+      <li>Jeder Skin und jedes Paket wird einmal bezahlt. Es gibt kein Abo und
+      keine automatische Verlängerung. Ein gekaufter Skin kann beliebig oft
+      verwendet werden, auf allen Gebäuden, für die er gemacht ist.</li>
+      <li>Skins sind unabhängig von Study Farm Pro: Du brauchst kein Abo, um sie
+      zu kaufen oder zu benutzen, sie sind nicht im Abo enthalten, und du
+      behältst sie, wenn dein Abo endet.</li>
+      <li>Mit dem Kauf erhältst du das einfache, nicht übertragbare Recht, den
+      Skin in der App privat zu nutzen. Skins können nicht weiterverkauft,
+      übertragen oder gegen Geld, Münzen oder andere Inhalte der App
+      eingetauscht werden.</li>
+      <li>Gekaufte Skins sind an dein Google-Konto gebunden. Nach einer
+      Neuinstallation oder auf einem neuen Gerät holst du sie im Shop unter
+      „Skins“ mit „Restore purchases“ zurück.</li>
+      <li>Das Angebot an Skins kann sich ändern. Skins, die du bereits gekauft
+      hast, bleiben dir erhalten. Wird ein Kauf erstattet oder rückgängig
+      gemacht, wird der Skin wieder entfernt.</li>
+    </ul>
+
+    <h3>7. Widerruf und Erstattungen</h3>
+    <p>Widerruf und Erstattungen von Abos und Skins richten sich nach den Regeln von Google Play,
+    da Google der Verkäufer ist. Erstattungen kannst du direkt bei Google
+    beantragen. Gesetzliche Rechte als Verbraucher bleiben unberührt.</p>
+
+    <h3>8. Deine Daten</h3>
+    <p>Dein Spielstand wird auf deinem Gerät gespeichert. Für Verluste durch
+    Deinstallation, Gerätewechsel ohne Sicherung oder Löschen der App-Daten
+    kann ich keine Wiederherstellung anbieten. Dein Abo und
+    deine gekauften Skins sind an dein Google-Konto gebunden und können über
+    „Restore purchases“ wiederhergestellt werden. Im Spiel verdiente Münzen
+    und Gegenstände gehören zum Spielstand und lassen sich so nicht
+    wiederherstellen. Siehe auch die
+    <a href="#datenschutz">Datenschutzerklärung</a>.</p>
+
+    <h3>9. Haftung</h3>
+    <p>Ich hafte unbeschränkt bei Vorsatz und grober Fahrlässigkeit, bei
+    Verletzung von Leben, Körper oder Gesundheit sowie nach dem
+    Produkthaftungsgesetz. Bei leichter Fahrlässigkeit hafte ich nur für die
+    Verletzung wesentlicher Vertragspflichten und begrenzt auf den
+    vorhersehbaren, typischen Schaden. Im Übrigen ist die Haftung
+    ausgeschlossen.</p>
+
+    <h3>10. Schlussbestimmungen</h3>
+    <p>Es gilt deutsches Recht. Wenn du Verbraucher bist, bleiben zwingende
+    Verbraucherschutzvorschriften des Landes, in dem du lebst, unberührt.
+    Sollte eine Bestimmung unwirksam sein, bleiben die übrigen wirksam.</p>
+    <a class="top" href="#top">↑ Nach oben</a>
+  </section>
+
+  <section class="doc" id="impressum" lang="de">
     <h2>Impressum</h2>
     <p class="muted">Angaben gemäß § 5 DDG</p>
     <p>Joost Mispagel<br>
     Lachnerstraße 11<br>
-    76131 Karlsruhe<br>
+    76131, Karlsruhe<br>
     Deutschland</p>
 
-    <h2>Kontakt</h2>
+    <h3>Kontakt</h3>
     <p>E-Mail: <a href="mailto:joost.mispagel@gmail.com">joost.mispagel@gmail.com</a></p>
 
-    <h2>Verbraucherstreitbeilegung</h2>
+    <h3>Verbraucherstreitbeilegung</h3>
     <p>Ich bin nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren
     vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+    <a class="top" href="#top">↑ Nach oben</a>
   </section>
 
   <!-- ===================================================== ENGLISH -->
-  <section class="lang" id="en" lang="en">
-    <h2>Privacy Policy</h2>
-    <p class="muted">Last updated: November 22, 2026</p>
 
-    <h2>Who is responsible</h2>
+  <section class="doc" id="privacy" lang="en">
+    <h2>Privacy Policy</h2>
+    <p class="muted">Last updated: November 25, 2026</p>
+
+    <h3>Who is responsible</h3>
     <p>Joost Mispagel<br>
     Lachnerstraße 11<br>
-    76131 Karlsruhe, Germany<br>
+    76131, Karlsruhe, Germany<br>
     Email: <a href="mailto:joost.mispagel@gmail.com">joost.mispagel@gmail.com</a></p>
 
-    <h2>In short</h2>
-    <p class="short">Skyline Drop needs no account, and I do not collect any
-    personal data myself. Your game progress stays on your device. The app is
-    funded by ads from <strong>Google AdMob</strong>, and Google processes data
-    such as your device's advertising ID to serve them. In the EU you only get
-    personalized ads if you consent.</p>
+    <h3>In short</h3>
+    <p>Study Farm needs no account and contains no ads, analytics or tracking.
+    Your progress stays on your device. Only for purchases in the app
+    (the Study Farm Pro subscription and individual skins), and for checking
+    them, is the data needed for that sent to Google Play and to RevenueCat,
+    the service that manages purchases for me.</p>
 
-    <h2>Data on your device</h2>
-    <p>The following is stored only on your device and never sent to me: your
-    best score, your coins, the skins you bought and selected, and the sound
-    on/off setting. Uninstalling the app, or clearing its data in Android's
-    settings, removes it completely.</p>
+    <h3>Data on your device</h3>
+    <p>Your progress (such as your farm, coins, experience points, your farm's
+    name, focus times, stats, goals and settings, and which skins your buildings
+    wear) is stored on your device and never sent to me. Uninstalling the app,
+    or clearing its data in Android's settings, removes it. So that your
+    purchases work offline, the app also remembers on your device whether you
+    have Pro and which skins you bought.</p>
+    <p>If Android backup is turned on, Android may back this data up to your
+    Google account so it can be restored on a new phone. You control this in
+    your device settings; the backup is done by Google, not by me.</p>
 
-    <h2>Advertising (Google AdMob)</h2>
-    <p>The app shows ads through Google AdMob, a service of Google Ireland
-    Limited, Gordon House, Barrow Street, Dublin 4, Ireland. There are
-    full-screen ads between some rounds and optional rewarded videos (such as
-    "Continue"). To serve and measure ads and to prevent fraud, Google
-    processes, among other things:</p>
+    <h3>Purchases in the app: Google Play</h3>
+    <p>In the app you can buy the Study Farm Pro subscription and skins (new
+    looks for your buildings, one at a time or in a bundle). Both are sold
+    through Google Play. Google handles purchase, payment and refunds, and for
+    the subscription also renewal and cancellation (Google Ireland Ltd. / Google
+    Commerce Ltd., Gordon House, Barrow Street, Dublin 4, Ireland). I never
+    receive your payment details. The
+    <a href="https://policies.google.com/privacy">Google Privacy Policy</a> applies.</p>
+
+    <h3>Purchases in the app: RevenueCat</h3>
+    <p>To check whether you have Study Farm Pro and which skins you bought, and
+    to restore purchases on a new device, the app uses RevenueCat
+    (RevenueCat, Inc., 1032 E Brandon Blvd #3003, Brandon, FL 33511, USA). This
+    involves:</p>
     <ul>
-      <li>your device's advertising ID (Android Advertising ID) or other device identifiers,</li>
-      <li>your IP address (used to estimate your approximate location),</li>
-      <li>device and app information (such as device model, operating system, language, app version),</li>
-      <li>your interactions with ads (such as impressions and clicks).</li>
+      <li>a random, anonymous user ID (no name, no email address),</li>
+      <li>your purchase and subscription history (such as the subscription or
+      skins bought, price and currency, purchase date, for the subscription
+      also expiry date and trial, refunds, and the Google Play receipt),</li>
+      <li>technical details such as app version, Android version, language,
+      country, and your IP address when connecting.</li>
     </ul>
-    <p><strong>Legal basis:</strong> Personalized ads, and storing or reading
-    identifiers on your device, only happen with your consent (Art. 6(1)(a)
-    GDPR, § 25(1) TDDDG). You are asked for this consent through a Google
-    consent dialog when you first open the app. Without consent, Google may
-    serve non-personalized or limited ads.</p>
-    <p><strong>Withdrawing consent:</strong> You can change or withdraw your
-    consent at any time in the app's privacy settings. You can also reset or
-    delete your advertising ID in Android's settings under "Privacy → Ads".</p>
-    <p>Google may process data outside the EU, for example in the USA. Google
-    is certified under the EU-US Data Privacy Framework and also uses Standard
-    Contractual Clauses. More information:
-    <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a>
-    and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+    <p>The legal basis is Art. 6(1)(b) GDPR (performing the contract for
+    the subscription or skin) and Art. 6(1)(f) GDPR (legitimate interest in
+    reliably managing purchases). RevenueCat processes this data on my behalf
+    under a data processing agreement. As RevenueCat is based in the USA, data
+    may be transferred there on the basis of the EU Standard Contractual
+    Clauses (Art. 46 GDPR). See the
+    <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a>.</p>
+    <p>Even if you never buy anything, the app briefly contacts RevenueCat at
+    start-up to check your purchases and to load the skins on sale with their
+    prices; only the anonymous ID and the technical details are sent then.</p>
 
-    <h2>Permissions</h2>
-    <ul>
-      <li><strong>Internet</strong> – to load ads.</li>
-      <li><strong>Vibration</strong> – for short haptic feedback while playing.</li>
-      <li><strong>Advertising ID</strong> – used by Google's ads SDK (see above).</li>
-    </ul>
-    <p>The app does not request access to your camera, microphone, precise
-    location, contacts or files.</p>
+    <h3>How long data is kept</h3>
+    <p>Purchase data is kept as long as needed to manage your subscription, to
+    provide your skins and to meet legal retention duties (e.g. tax records, up to 10 years), and
+    deleted afterwards. You can ask for deletion by email at any time unless a
+    retention duty applies.</p>
 
-    <h2>Google Play</h2>
-    <p>When you download the app from Google Play, Google processes data on its
-    own terms under the
-    <a href="https://policies.google.com/privacy">Google Privacy Policy</a>,
-    which I have no control over.</p>
+    <h3>Permissions</h3>
+    <p>The app uses internet access (for purchases), Google Play billing and, if
+    you allow it, notifications that tell you a focus session is over. Your
+    device creates these notifications itself; no data is sent for them. The
+    app does not request access to your camera, microphone, location,
+    contacts or files.</p>
 
-    <h2>Children</h2>
-    <p>The app is not directed at children under 13. I do not knowingly
-    collect data from children.</p>
+    <h3>Children</h3>
+    <p>The app collects no data that could identify a child. Purchases through
+    Google Play are subject to Google Play's family and parental settings.</p>
 
-    <h2>Your rights</h2>
+    <h3>Your rights</h3>
     <p>Under the GDPR you have the right to access, rectification, erasure,
-    restriction of processing, data portability and objection, the right to
-    withdraw consent at any time, and the right to lodge a complaint with a
-    data protection authority. Since I store no data about you myself,
-    requests about advertising data usually concern Google. You can contact me
-    by email with any questions.</p>
+    restriction of processing, data portability and objection. Just email me.
+    As I only know an anonymous ID, it helps to include the order number from
+    your Google Play receipt (it starts with “GPA.”). You also have the right to
+    lodge a complaint with a data protection authority.</p>
 
-    <h2>Changes</h2>
-    <p>If the app changes so that it processes more data, this policy will be
+    <h3>Changes</h3>
+    <p>If the app changes so that it processes other data, this policy will be
     updated first.</p>
+    <a class="top" href="#top">↑ Back to top</a>
   </section>
 
-  <section class="lang" id="imprint" lang="en">
+  <section class="doc" id="terms" lang="en">
+    <h2>Terms of Use</h2>
+    <p class="muted">Last updated: November 25, 2026</p>
+
+    <h3>1. Scope</h3>
+    <p>These terms apply to the Study Farm app, the Study Farm Pro subscription
+    and the skins offered in the app, provided by Joost Mispagel (see <a href="#imprint">Imprint</a>).</p>
+
+    <h3>2. The app</h3>
+    <p>Study Farm is free to use. The optional Study Farm Pro subscription
+    unlocks extra features, currently including detailed stats, focus
+    routines, all focus sounds and special trees. The exact features are shown
+    in the app before you buy. Features may be improved, added or changed;
+    the essential scope of an active subscription will not be reduced. You can
+    also buy skins (see section 6).</p>
+
+    <h3>3. Purchase and prices</h3>
+    <p>Study Farm Pro and skins are sold only through Google Play, and the
+    <a href="https://play.google.com/about/play-terms/">Google Play Terms of Service</a>
+    also apply to purchase and payment. The price is the one shown in the app
+    and in Google Play's purchase dialog, including applicable taxes.</p>
+
+    <h3>4. Subscription: term, renewal and free trial</h3>
+    <ul>
+      <li>The subscription runs for one month or one year, as you choose.</li>
+      <li>It renews automatically for the same period unless you cancel at
+      least 24 hours before it ends. Payment is charged to your Google Play
+      account.</li>
+      <li>If a free trial is offered, it turns into a paid subscription when it
+      ends unless you cancel before then.</li>
+    </ul>
+
+    <h3>5. Subscription: cancelling</h3>
+    <p>You can cancel any time in Google Play (Play Store → profile picture →
+    Payments &amp; subscriptions → Subscriptions) or in the app under Profile → “Manage
+    Subscription”. Cancelling takes effect at the end of the period you have
+    paid for; Pro stays unlocked until then. Uninstalling the app does not
+    cancel the subscription.</p>
+
+    <h3>6. Skins (one-time purchases)</h3>
+    <ul>
+      <li>Skins are digital content that changes how your buildings or animals
+      look in the app. They are purely cosmetic and give no advantage in the
+      game. What a skin or bundle contains is shown in the app before you
+      buy.</li>
+      <li>Each skin and each bundle is paid for once. There is no subscription
+      and no automatic renewal. Once bought, a skin can be used as often as you
+      like, on every building it is made for.</li>
+      <li>Skins are independent of Study Farm Pro: you do not need a
+      subscription to buy or use them, they are not included in the
+      subscription, and you keep them when your subscription ends.</li>
+      <li>Buying a skin gives you a non-exclusive, non-transferable right to
+      use it privately in the app. Skins cannot be resold, transferred or
+      exchanged for money, coins or other content in the app.</li>
+      <li>Skins you bought belong to your Google account. After reinstalling, or
+      on a new device, get them back in the shop under “Skins” with “Restore
+      purchases”.</li>
+      <li>The skins on offer may change. Skins you have already bought stay
+      yours. If a purchase is refunded or reversed, the skin is removed
+      again.</li>
+    </ul>
+
+    <h3>7. Withdrawal and refunds</h3>
+    <p>Withdrawal and refunds for subscriptions and skins follow Google Play's rules, as Google is the
+    seller. You can request a refund directly from Google. Your statutory
+    consumer rights are not affected.</p>
+
+    <h3>8. Your data</h3>
+    <p>Your progress is stored on your device. I cannot restore progress lost
+    by uninstalling, switching phones without a backup, or clearing the app's
+    data. Your subscription and the skins you bought belong to your Google
+    account and can be restored with “Restore purchases”. Coins and items
+    earned in the game are part of your progress and cannot be restored this
+    way. See also the
+    <a href="#privacy">Privacy Policy</a>.</p>
+
+    <h3>9. Liability</h3>
+    <p>I am liable without limitation for intent and gross negligence, for
+    injury to life, body or health, and under the German Product Liability
+    Act. For slight negligence I am liable only for breach of essential
+    contractual obligations, limited to the foreseeable, typical damage.
+    Otherwise liability is excluded.</p>
+
+    <h3>10. Final provisions</h3>
+    <p>German law applies. If you are a consumer, mandatory consumer
+    protection laws of the country where you live remain unaffected. If any
+    provision is invalid, the rest remain valid.</p>
+    <a class="top" href="#top">↑ Back to top</a>
+  </section>
+
+  <section class="doc" id="imprint" lang="en">
     <h2>Imprint</h2>
     <p class="muted">Information under § 5 DDG (German Digital Services Act)</p>
     <p>Joost Mispagel<br>
     Lachnerstraße 11<br>
-    76131 Karlsruhe<br>
+    76131, Karlsruhe<br>
     Germany</p>
 
-    <h2>Contact</h2>
+    <h3>Contact</h3>
     <p>Email: <a href="mailto:joost.mispagel@gmail.com">joost.mispagel@gmail.com</a></p>
 
-    <h2>Consumer dispute resolution</h2>
+    <h3>Consumer dispute resolution</h3>
     <p>I am neither willing nor obliged to take part in dispute resolution
     proceedings before a consumer arbitration board.</p>
+    <a class="top" href="#top">↑ Back to top</a>
   </section>
 </main>
 </body>
